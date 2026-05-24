@@ -1,0 +1,17 @@
+# Maven / Java build output
+/target/
+*.class
+
+# Logs
+*.log
+logs/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# Optional: local env files
+.env
